@@ -1,243 +1,881 @@
 <!doctype html>
-<html class="no-js" lang="en">
-
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Iffah Illiyyin | CSA30203 Computer Network Security E-Portfolio</title>
-    <meta name="description"
-        content="Academic & Career E-Portfolio for CSA30203 Special Topics in Computer Network Security — Iffah Illiyyin Binti Mohd Jawali">
+    <title>Iffah Illiyyin | CSA30203 Network Security E-Portfolio</title>
+    <meta name="description" content="Academic & Career E-Portfolio for CSA30203 Special Topics in Computer Network Security — Iffah Illiyyin">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
 
-    <!-- CSS here -->
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-    <link rel="stylesheet" href="assets/css/slicknav.css">
-    <link rel="stylesheet" href="assets/css/flaticon.css">
-    <link rel="stylesheet" href="assets/css/progressbar_barfiller.css">
-    <link rel="stylesheet" href="assets/css/gijgo.css">
-    <link rel="stylesheet" href="assets/css/animate.min.css">
-    <link rel="stylesheet" href="assets/css/animated-headline.css">
-    <link rel="stylesheet" href="assets/css/magnific-popup.css">
-    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
-    <link rel="stylesheet" href="assets/css/themify-icons.css">
-    <link rel="stylesheet" href="assets/css/slick.css">
-    <link rel="stylesheet" href="assets/css/nice-select.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Bootstrap 4 & Font Awesome CDNs -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Custom Palette & E-Portfolio Card Overrides -->
+    <!-- Custom Dark Plum (#261732) & Olive-Taupe (#AEA989) Theme -->
     <style>
-        #preloader-active {
-            display: none !important;
-        }
-
         /* =========================================================
-           PALETTE OVERRIDES
-           - Deep Plum:        #261732 (replaces yellow / primary dark)
-           - Warm Olive-Taupe: #AEA989 (replaces maroon / secondary accent)
+           PALETTE VARIABLES
+           - Main Background:  #261732 (Deep Plum)
+           - Elevated Cards:   #2F1D3D / #382348
+           - Primary Accent:   #AEA989 (Warm Olive-Taupe)
+           - Primary Text:     #FAF9F6 (Soft Cream)
            ========================================================= */
         html {
             scroll-behavior: smooth;
         }
 
         body {
-            background-color: #FAF9F6 !important;
-            color: #261732 !important;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #261732;
+            color: #FAF9F6;
+            padding-top: 72px;
         }
 
-        /* Header & Sticky Navigation */
-        .header-area,
-        .main-header,
-        .header-sticky.sticky-bar {
-            background: #261732 !important;
+        /* Sticky Top Navigation */
+        .navbar-custom {
+            background-color: #1D1126;
+            border-bottom: 2px solid #AEA989;
+            padding: 12px 0;
         }
 
-        .brand-title {
-            color: #FAF9F6 !important;
+        .navbar-custom .navbar-brand {
+            color: #FAF9F6;
             font-weight: 800;
             font-size: 20px;
-            letter-spacing: 0.5px;
-            text-decoration: none !important;
+            letter-spacing: 0.4px;
         }
 
-        .brand-title span {
-            color: #AEA989 !important;
+        .navbar-custom .navbar-brand span {
+            color: #AEA989;
         }
 
-        .main-header .main-menu ul li a {
+        .navbar-custom .nav-link {
             color: #FAF9F6 !important;
-            font-size: 14px !important;
-            padding: 24px 12px !important;
+            font-size: 13.5px;
+            font-weight: 600;
+            padding: 8px 11px !important;
+            transition: color 0.2s ease;
         }
 
-        .main-header .main-menu ul li a:hover,
-        .main-header .main-menu ul li.active a {
+        .navbar-custom .nav-link:hover,
+        .navbar-custom .nav-link.active {
             color: #AEA989 !important;
         }
 
-        .header-btn,
-        .btn {
-            background: #AEA989 !important;
+        .navbar-toggler {
+            border-color: #AEA989;
+        }
+
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23AEA989' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+        }
+
+        .nav-cta-btn {
+            background-color: #AEA989;
             color: #261732 !important;
-            border: 1px solid #AEA989 !important;
-            font-weight: 700 !important;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 7px 14px;
+            border-radius: 5px;
+            text-decoration: none !important;
+            transition: all 0.2s ease;
         }
 
-        .header-btn:hover,
-        .btn:hover {
-            background: #261732 !important;
+        .nav-cta-btn:hover {
+            background-color: #FAF9F6;
+            color: #261732 !important;
+        }
+
+        /* Hero Banner */
+        .hero-banner {
+            background: linear-gradient(180deg, #1D1126 0%, #261732 100%);
+            color: #FAF9F6;
+            padding: 70px 0 60px;
+            border-bottom: 2px solid #AEA989;
+        }
+
+        .hero-subtitle {
+            color: #AEA989;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 10px;
+        }
+
+        .hero-title {
+            color: #FAF9F6;
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 14px;
+        }
+
+        .hero-role {
+            color: #E2DDD0;
+            font-size: 17.5px;
+            font-weight: 500;
+            margin-bottom: 26px;
+        }
+
+        .hero-role strong {
+            color: #AEA989;
+        }
+
+        .hero-btn-primary {
+            display: inline-block;
+            background-color: #AEA989;
+            color: #261732 !important;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 10px 20px;
+            border-radius: 6px;
+            margin-right: 10px;
+            margin-bottom: 8px;
+            text-decoration: none !important;
+            transition: all 0.2s ease;
+        }
+
+        .hero-btn-primary:hover {
+            background-color: #FAF9F6;
+        }
+
+        .hero-btn-outline {
+            display: inline-block;
+            background-color: transparent;
             color: #AEA989 !important;
-            border-color: #AEA989 !important;
+            border: 1.5px solid #AEA989;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 9px 18px;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            text-decoration: none !important;
+            transition: all 0.2s ease;
         }
 
-        .header-btn::before,
-        .btn::before {
-            background: #261732 !important;
+        .hero-btn-outline:hover {
+            background-color: #AEA989;
+            color: #261732 !important;
         }
 
-        /* Hero Area */
-        .slider-area,
-        .single-slider {
-            background: #261732 !important;
-            background-image: none !important;
-            min-height: 440px !important;
-            padding-top: 90px;
-            padding-bottom: 50px;
-        }
-
-        .hero__caption h1 {
-            color: #FAF9F6 !important;
-            font-size: 46px !important;
-            font-weight: 800 !important;
-            margin-bottom: 12px !important;
-        }
-
-        .hero__caption p {
-            color: #AEA989 !important;
-            font-size: 18px !important;
-            font-weight: 600 !important;
-        }
-
-        .hero__caption .cd-headline,
-        .hero__caption .cd-words-wrapper b {
-            color: #FAF9F6 !important;
-            font-size: 20px !important;
-        }
-
-        /* Section Backgrounds & Titles */
+        /* Sections & Headers */
         .portfolio-section {
-            padding: 65px 0;
+            background-color: #261732;
+            padding: 58px 0;
+            scroll-margin-top: 70px;
         }
 
         .portfolio-section.bg-alt {
-            background-color: #F3F1EA !important;
+            background-color: #21142B;
         }
 
-        .section-tittle h2 {
-            color: #261732 !important;
-            font-size: 30px !important;
-            font-weight: 800 !important;
+        .section-header {
+            margin-bottom: 28px;
         }
 
-        .section-tittle h2::before {
-            background: #AEA989 !important;
+        .section-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-bottom: 10px;
         }
 
         .section-tag {
             display: inline-block;
-            background: #261732;
-            color: #AEA989;
+            background-color: #AEA989;
+            color: #261732;
             font-size: 11px;
-            font-weight: 700;
+            font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.9px;
             padding: 4px 10px;
             border-radius: 4px;
-            margin-bottom: 8px;
         }
 
-        /* Clean Card Layout (Meyawo / Black & White Style) */
+        .section-subtag {
+            display: inline-block;
+            background-color: rgba(174, 169, 137, 0.16);
+            color: #AEA989;
+            border: 1px solid #AEA989;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 4px;
+        }
+
+        .section-header h2 {
+            color: #FAF9F6;
+            font-size: 27px;
+            font-weight: 800;
+            margin-bottom: 0;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-header h2::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 55px;
+            height: 3px;
+            background-color: #AEA989;
+        }
+
+        /* Dark Plum Elevated Cards with Olive-Taupe Accents */
         .portfolio-card {
-            background: #FFFFFF;
-            border: 1px solid #E4E0D4;
-            border-left: 5px solid #261732;
-            border-top: 2px solid #AEA989;
+            background-color: #2F1D3D;
+            border: 1px solid rgba(174, 169, 137, 0.32);
+            border-left: 5px solid #AEA989;
             border-radius: 8px;
-            padding: 24px 26px;
+            padding: 24px 28px;
             margin-bottom: 24px;
-            box-shadow: 0 4px 14px rgba(38, 23, 50, 0.06);
+            box-shadow: 0 8px 22px rgba(15, 8, 22, 0.35);
         }
 
-        .portfolio-card h4 {
-            color: #261732 !important;
+        .portfolio-card h3 {
+            color: #AEA989;
             font-size: 18px;
             font-weight: 700;
-            margin-bottom: 12px;
+            margin-top: 22px;
+            margin-bottom: 10px;
         }
 
-        .portfolio-card h4 i {
-            color: #AEA989 !important;
-            margin-right: 8px;
+        .portfolio-card h3:first-child {
+            margin-top: 0;
         }
 
         .portfolio-card p,
         .portfolio-card li {
-            color: #33293B !important;
+            color: #F2EFE9;
             font-size: 14.5px;
-            line-height: 1.7;
+            line-height: 1.72;
         }
 
-        .portfolio-card a:not(.evidence-btn) {
-            color: #261732 !important;
-            font-weight: 700;
-            text-decoration: underline;
+        .portfolio-card strong {
+            color: #FFFFFF;
         }
 
-        /* Candidate Profile List & Tech Stack Pills */
-        .profile-list {
-            list-style: none;
-            padding-left: 0;
+        .portfolio-card ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+
+        .portfolio-card ul:last-child {
             margin-bottom: 0;
         }
 
-        .profile-list li {
-            padding: 8px 0;
-            border-bottom: 1px solid #ECE8DC;
-            font-size: 14.5px;
+        .portfolio-card li {
+            margin-bottom: 8px;
         }
 
-        .profile-list li:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
+        /* Career Pathway Sub-Cards (Section B) */
+        .career-box {
+            background-color: #382348;
+            border: 1px solid rgba(174, 169, 137, 0.28);
+            border-left: 4px solid #AEA989;
+            border-radius: 6px;
+            padding: 20px 22px;
+            margin-bottom: 20px;
         }
 
-        .tech-pill {
-            display: inline-block;
-            background: #261732;
-            color: #FAF9F6;
-            border: 1px solid #AEA989;
-            border-radius: 20px;
-            padding: 5px 13px;
-            font-size: 12.5px;
-            font-weight: 600;
-            margin: 4px 5px 4px 0;
+        .career-box:last-child {
+            margin-bottom: 0;
+        }
+
+        .career-box h3 {
+            margin-top: 0;
+            color: #AEA989;
+            font-size: 17.5px;
         }
 
         /* Evidence Artifact Buttons */
         .evidence-btn {
             display: inline-block;
-            background: #261732 !important;
-            color: #FAF9F6 !important;
-            border: 1px solid #261732;
-            font-size: 13px;
-            font-weight: 600;
-            padding: 7px 14px;
-            border-radius: 5px;
-            margin: 5px 7px 5px 0;
+            background-color: #AEA989;
+            color: #261732 !important;
+            border: 1px solid #AEA989;
+            font-size: 12.5px;
+            font-weight: 700;
+            padding: 4px 11px;
+            border-radius: 4px;
+            margin: 3px 4px 3px 3px;
             text-decoration: none !important;
-            transition: all 0.25s ease;
+            transition: all 0.2s ease;
         }
 
         .evidence-btn i {
-            color: #AEA989
+            color: #261732;
+            margin-right: 5px;
+        }
+
+        .evidence-btn:hover {
+            background-color: #FAF9F6;
+            color: #261732 !important;
+            border-color: #FAF9F6;
+        }
+
+        /* Tables (Sections E & F) */
+        .table-portfolio {
+            background-color: #2F1D3D;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .table-portfolio thead th {
+            background-color: #AEA989;
+            color: #261732;
+            border-color: #AEA989;
+            font-weight: 800;
+            vertical-align: middle !important;
+        }
+
+        .table-portfolio td {
+            background-color: #382348;
+            border-color: rgba(174, 169, 137, 0.28);
+            color: #F2EFE9;
+            vertical-align: middle !important;
+            line-height: 1.55;
+        }
+
+        .table-portfolio.table-hover tbody tr:hover td {
+            background-color: #422954;
+            color: #FFFFFF;
+        }
+
+        .gap-tag {
+            display: inline-block;
+            padding: 3px 9px;
+            font-size: 12px;
+            font-weight: 700;
+            border-radius: 4px;
+        }
+
+        .gap-major {
+            background-color: #AEA989;
+            color: #261732;
+        }
+
+        .gap-mod {
+            background-color: rgba(174, 169, 137, 0.25);
+            color: #FAF9F6;
+            border: 1px solid #AEA989;
+        }
+
+        .gap-minor {
+            background-color: #261732;
+            color: #AEA989;
+            border: 1px solid rgba(174, 169, 137, 0.5);
+        }
+
+        /* Footer & Back-to-Top */
+        .footer-custom {
+            background-color: #1D1126;
+            color: #FAF9F6;
+            border-top: 2px solid #AEA989;
+            padding: 28px 0;
+            font-size: 13.5px;
+        }
+
+        .footer-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background-color: #AEA989;
+            color: #261732 !important;
+            margin-right: 8px;
+            text-decoration: none !important;
+            transition: all 0.2s ease;
+        }
+
+        .footer-social a:hover {
+            background-color: #FAF9F6;
+        }
+
+        .back-to-top {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            width: 40px;
+            height: 40px;
+            border-radius: 6px;
+            background-color: #AEA989;
+            color: #261732 !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            text-decoration: none !important;
+            z-index: 999;
+        }
+
+        .back-to-top:hover {
+            background-color: #FAF9F6;
+            color: #261732 !important;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Iffah <span>Illiyyin</span></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="portfolioNav">
+                <ul class="navbar-nav ml-auto mr-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#section-a">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section-b">Careers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section-c">DFIR</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section-d">Future Outlook</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section-e">Skills &amp; Plan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section-g">Reflection</a></li>
+                </ul>
+                <a href="#section-h" class="nav-cta-btn mt-2 mt-lg-0">Evidence &amp; Refs <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="hero-banner" id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10">
+                    <div class="hero-subtitle">CSA30203 Special Topics in Computer Network Security &bull; E-Portfolio</div>
+                    <h1 class="hero-title">Iffah Illiyyin</h1>
+                    <p class="hero-role">Final-Year B.Sc. Computer Science (Software Development) &bull; Aspiring <strong>Digital Forensics &amp; Incident Response (DFIR) Analyst</strong></p>
+                    <div>
+                        <a href="#section-a" class="hero-btn-primary"><i class="fas fa-user-shield mr-2"></i>Explore E-Portfolio</a>
+                        <a href="#section-h" class="hero-btn-outline"><i class="fas fa-folder-open mr-2"></i>Supporting Evidence</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION A -->
+        <section class="portfolio-section" id="section-a">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section A &bull; Profile &amp; Direction</span>
+                        <span class="section-subtag">CSA30203 E-Portfolio</span>
+                    </div>
+                    <h2>My Academic Background, Interests &amp; Career Direction</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <p>I am a final-year undergraduate student pursuing a <strong>Bachelor’s in Computer Science majoring in Software Development</strong>. Throughout my degree, I have built a foundation in programming, database engineering, and core security principles, developing a strong curiosity for how systems behave internally, especially when diagnosing failures or tracing security incidents.</p>
+
+                    <h3>Computing Areas That Interest Me</h3>
+                    <ul>
+                        <li>Software Development &amp; System Architecture</li>
+                        <li>Digital Investigation &amp; Incident Analysis</li>
+                        <li>Database Systems, Big Data Engineering &amp; Data Analytics</li>
+                        <li>Artificial Intelligence Applications in Cybersecurity</li>
+                    </ul>
+
+                    <h3>Existing Technical &amp; Personal Skills</h3>
+                    <ul>
+                        <li><strong>Programming &amp; Web Development:</strong> Python, JavaScript, Dart, C, and HTML.</li>
+                        <li><strong>Databases:</strong> MySQL, relational database design, and basic query optimization.</li>
+                        <li><strong>Security &amp; Networking Basics:</strong> Core cryptography concepts (symmetric/asymmetric encryption, hashing, SSL/TLS) and foundational networking protocols.</li>
+                        <li><strong>Personal &amp; Professional Skills:</strong> Analytical and critical thinking, problem-solving, teamwork and collaboration, effective communication, time management, and adaptability.</li>
+                    </ul>
+
+                    <h3>Preferred Type of Work &amp; Initial Career Aspiration</h3>
+                    <p class="mb-0">I enjoy <strong>investigative, analytical, and system-building work</strong> especially roles that involve examining data, uncovering root causes, and understanding the complete picture behind an event. My initial career aspiration after graduating is to begin in a junior software development, database, or security operations role to gain practical production experience, with the focused goal of specializing as a <strong>Digital Forensics &amp; Incident Response (DFIR) Analyst</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION B -->
+        <section class="portfolio-section bg-alt" id="section-b">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section B &bull; Industry Research</span>
+                        <span class="section-subtag">3 Career Pathways &bull; JobStreet Malaysia Data</span>
+                    </div>
+                    <h2>Security-Related Computing Career Exploration</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <p>Based on active Malaysian industry job postings (JobStreet Malaysia, accessed December 2026), I investigated three security-relevant computing career pathways:</p>
+
+                    <div class="career-box">
+                        <h3>1. Digital Forensics &amp; Incident Response (DFIR) Analyst</h3>
+                        <p><strong>Reference Listing:</strong> DFIR Analyst &mdash; S Squad Sdn. Bhd. (Kuala Lumpur)</p>
+                        <ul>
+                            <li><strong>Main Responsibilities:</strong> Investigate cybersecurity incidents including malware infections, ransomware, phishing, and insider threats; collect, preserve, and analyze digital evidence across endpoints, servers, cloud environments, and network logs while maintaining chain of custody; perform disk, memory, and network forensics; conduct root cause analysis and write detailed incident investigation reports.</li>
+                            <li><strong>Technical Skills:</strong> Windows and Linux internals, networking fundamentals, MITRE ATT&amp;CK &amp; Cyber Kill Chain, SIEM platforms (Splunk, Microsoft Sentinel, QRadar, Elastic), EDR tools (CrowdStrike, Microsoft Defender), forensic suites (Autopsy, FTK, EnCase, Volatility, Wireshark, KAPE), and Python/PowerShell scripting.</li>
+                            <li><strong>Personal / Professional Skills:</strong> Investigative curiosity, attention to detail, cross-team collaboration (SOC, IT, Threat Intelligence, and Legal teams), structured technical report writing, and working calmly under pressure.</li>
+                            <li><strong>Qualifications &amp; Certifications:</strong> Bachelor’s degree in Computer Science, Cybersecurity, or Digital Forensics; certifications such as CompTIA Security+, Blue Team Level 1 (BTL1), GIAC Certified Forensic Examiner (GCFE), or EC-Council CHFI.</li>
+                            <li><strong>Possible Industries:</strong> Cybersecurity consulting firms, Managed Security Service Providers (MSSPs), financial institutions, telecommunications, and law enforcement/government agencies.</li>
+                            <li><strong>Career Progression:</strong> Junior SOC / Incident Responder &rarr; DFIR Analyst &rarr; Senior DFIR Specialist / Threat Hunter &rarr; Incident Response Manager / Head of Cyber Forensics.</li>
+                        </ul>
+                    </div>
+
+                    <div class="career-box">
+                        <h3>2. Database Engineer / Database Security Specialist</h3>
+                        <p><strong>Reference Listing:</strong> Database Engineer &mdash; AmBank Group (Damansara, Selangor)</p>
+                        <ul>
+                            <li><strong>Main Responsibilities:</strong> Maintain and enforce data access controls, apply database security patches, and support compliance and audit requirements; protect the confidentiality, integrity, and availability (CIA) of production and non-production database environments; perform query tuning, performance optimization, and disaster recovery operations.</li>
+                            <li><strong>Technical Skills:</strong> Relational and NoSQL databases (Oracle, MySQL, PostgreSQL, SQL Server, DB2), SQL query optimization, ETL and data warehousing, high-availability clustering, secure coding practices, automation scripting (Python, Shell, PowerShell), and backup/recovery tools.</li>
+                            <li><strong>Personal / Professional Skills:</strong> Strong analytical troubleshooting, working under tight timelines in 24/7 enterprise environments, SOP documentation, and cross-functional collaboration with developers and auditors.</li>
+                            <li><strong>Qualifications &amp; Certifications:</strong> Bachelor’s degree in IT or Computer Science; Oracle Certified Professional (OCP), Microsoft Certified: Azure Database Administrator, MySQL DBA, or CompTIA Security+.</li>
+                            <li><strong>Possible Industries:</strong> Banking and financial services, healthcare, e-commerce, telecommunications, and cloud service providers.</li>
+                            <li><strong>Career Progression:</strong> Junior DBA / Database Engineer &rarr; Senior Database Engineer / Database Security Specialist &rarr; Lead Data Architect &rarr; Head of Data Infrastructure.</li>
+                        </ul>
+                    </div>
+
+                    <div class="career-box">
+                        <h3>3. Secure Software Developer (Application Security Focus)</h3>
+                        <p><strong>Reference Listing:</strong> Junior Software Developer &mdash; Direct Access Solutions Sdn. Bhd. (Kuala Lumpur)</p>
+                        <ul>
+                            <li><strong>Main Responsibilities:</strong> Design, build, and maintain clean, testable frontend and backend product features; critically review code—including AI-assisted code—to eliminate logic flaws and security vulnerabilities before deployment; implement secure authentication, API integrations, and input validation across the SDLC.</li>
+                            <li><strong>Technical Skills:</strong> Programming languages (Python, Java, C#, JavaScript), REST APIs, Git version control, relational databases (SQL), secure coding standards (OWASP Top 10), and AI-assisted development/code review tools.</li>
+                            <li><strong>Personal / Professional Skills:</strong> Curiosity and continuous learning, critical judgment when auditing generated code, accountability, clear communication of blockers, and agile teamwork.</li>
+                            <li><strong>Qualifications &amp; Certifications:</strong> Bachelor’s degree in Computer Science or Software Engineering; verified GitHub project portfolio; certifications such as CompTIA Security+ or Certified Secure Software Lifecycle Professional (CSSLP).</li>
+                            <li><strong>Possible Industries:</strong> Fintech and trading platforms, software houses, SaaS companies, e-commerce, and enterprise IT departments.</li>
+                            <li><strong>Career Progression:</strong> Junior Software Developer &rarr; Mid/Senior Full-Stack Developer &rarr; Application Security (AppSec) / DevSecOps Engineer &rarr; Software Security Architect.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION C -->
+        <section class="portfolio-section" id="section-c">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section C &bull; Selected Career</span>
+                        <span class="section-subtag">DFIR Analyst &bull; Network Security Fit</span>
+                    </div>
+                    <h2>My Selected Career &amp; Its Relevance to Network Security</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <h3>Why I Selected This Career &amp; Alignment with My Interests</h3>
+                    <p>I selected the <strong>Digital Forensics &amp; Incident Response (DFIR) Analyst</strong> pathway because its primary purpose is investigating <em>why</em> and <em>how</em> security incidents happened. As a naturally inquisitive person, I enjoy piecing together technical clues, finding root causes, and reconstructing the complete picture of an event rather than merely applying surface fixes.</p>
+
+                    <h3>Connection to My Academic Background</h3>
+                    <p>My Bachelor’s in Computer Science (Software Development) gives me a strong foundation for digital forensics. Knowing how applications are written in C, Python, and JavaScript helps me analyze suspicious scripts and recognize abnormal software behavior. Additionally, my coursework in MySQL, database design, and data analytics directly supports forensic work, where investigators must query massive event logs, inspect application SQLite databases, and extract patterns from complex datasets.</p>
+
+                    <h3>Relevance to Network Security &amp; Key Security Responsibilities</h3>
+                    <p>Cyberattacks rarely stay isolated on a single workstation; attackers traverse networks to escalate privileges and exfiltrate data. Network security is integral to digital forensics because packet captures (PCAPs), firewall logs, DNS requests, and intrusion detection alerts provide the visibility needed to trace an attacker’s entry vector and lateral movement. Key security responsibilities include:</p>
+                    <ul>
+                        <li>Collecting and preserving volatile (RAM) and non-volatile (disk) evidence while maintaining strict legal <strong>chain of custody</strong>.</li>
+                        <li>Analyzing network traffic captures and SIEM/EDR logs to reconstruct attack timelines using frameworks like MITRE ATT&amp;CK.</li>
+                        <li>Supporting incident containment, malware eradication, and post-incident system hardening.</li>
+                        <li>Preparing clear, objective forensic investigation reports for technical, management, and legal teams.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION D -->
+        <section class="portfolio-section bg-alt" id="section-d">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section D &bull; Future Outlook</span>
+                        <span class="section-subtag">AI &amp; Cloud/IoT Trends</span>
+                    </div>
+                    <h2>Future Prospects &amp; Emerging Developments</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <h3>1. Artificial Intelligence &amp; Cybersecurity Automation</h3>
+                    <ul>
+                        <li><strong>How It Will Change the Career:</strong> Attackers increasingly leverage AI to generate polymorphic malware, automate reconnaissance, and produce convincing phishing or deepfake media. Meanwhile, enterprise networks generate far too much telemetry for manual review, shifting DFIR workflows toward AI-assisted triage and automated artifact collection.</li>
+                        <li><strong>New Knowledge &amp; Skills Needed:</strong> Analysts must learn to write automation scripts (Python/PowerShell) for rapid evidence collection, critically validate AI-generated SIEM/EDR alerts without over-relying on them, and develop skills in <strong>media/deepfake forensics</strong> to verify digital authenticity.</li>
+                    </ul>
+
+                    <h3>2. Cloud Computing &amp; IoT Expansion</h3>
+                    <ul>
+                        <li><strong>How It Will Change the Career:</strong> Traditional forensics focused on seizing physical hard drives. As businesses migrate workloads to ephemeral cloud containers (AWS, Azure) and deploy connected IoT devices, digital evidence becomes distributed, short-lived, and inaccessible via physical disk imaging.</li>
+                        <li><strong>New Knowledge &amp; Skills Needed:</strong> DFIR analysts will need expertise in <strong>cloud forensics</strong>—acquiring virtual machine snapshots, auditing cloud control-plane logs (e.g., AWS CloudTrail, Azure Monitor), and tracing API-level intrusions—alongside embedded/IoT device extraction.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION E -->
+        <section class="portfolio-section" id="section-e">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section E &bull; Readiness Evaluation</span>
+                        <span class="section-subtag">Skills Matrix</span>
+                    </div>
+                    <h2>Transferable Skills &amp; Competency Gaps</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <p>Evaluating my current capabilities against real-world DFIR Analyst requirements (such as the S Squad Sdn. Bhd. listing) highlights several transferable strengths alongside targeted technical gaps:</p>
+
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover table-portfolio">
+                            <thead>
+                                <tr>
+                                    <th>Career Requirement</th>
+                                    <th>My Current Capability</th>
+                                    <th>Evidence</th>
+                                    <th>Gap</th>
+                                    <th>Improvement Needed</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Programming &amp; Scripting</strong></td>
+                                    <td>Intermediate</td>
+                                    <td>Python, C, JS, Dart coursework &amp; coding projects</td>
+                                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                                    <td>Writing Python &amp; PowerShell scripts for automated log parsing and artifact extraction</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Database Knowledge</strong></td>
+                                    <td>Intermediate</td>
+                                    <td>MySQL design &amp; query optimization labs</td>
+                                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                                    <td>Inspecting forensic SQLite artifacts (browser/OS databases) and recovering deleted records</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Data Analytics &amp; Problem Solving</strong></td>
+                                    <td>Intermediate</td>
+                                    <td>Data analytics coursework &amp; software debugging</td>
+                                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                                    <td>Correlating large-scale security events in SIEM platforms (Splunk/Elastic)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Teamwork &amp; Communication</strong></td>
+                                    <td>Upper Intermediate</td>
+                                    <td>Group software development projects &amp; presentations</td>
+                                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                                    <td>Drafting formal, legally defensible forensic investigation reports</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Network Traffic &amp; Packet Analysis</strong></td>
+                                    <td>Beginner</td>
+                                    <td>Basic networking &amp; cryptography modules</td>
+                                    <td><span class="gap-tag gap-mod">Moderate</span></td>
+                                    <td>Deep packet inspection in Wireshark and analyzing intrusion/firewall logs</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Disk, Memory &amp; EDR Forensics</strong></td>
+                                    <td>Beginner / None</td>
+                                    <td>Theoretical network security concepts</td>
+                                    <td><span class="gap-tag gap-major">Major</span></td>
+                                    <td>Hands-on proficiency with Autopsy, FTK Imager, Volatility, and MITRE ATT&amp;CK mapping</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION F -->
+        <section class="portfolio-section bg-alt" id="section-f">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section F &bull; Action Plan</span>
+                        <span class="section-subtag">9-Month Roadmap</span>
+                    </div>
+                    <h2>My Personal Career Development Plan</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <p>To bridge my competency gaps over the next nine months as I transition from final-year student to graduate candidate, I have developed the following actionable plan:</p>
+
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover table-portfolio">
+                            <thead>
+                                <tr>
+                                    <th>Goal</th>
+                                    <th>Action &amp; Learning Activities</th>
+                                    <th>Expected Evidence</th>
+                                    <th>Timeline</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Close disk &amp; memory forensics gap</strong></td>
+                                    <td>Complete practical labs using <strong>Autopsy</strong>, <strong>FTK Imager</strong>, and <strong>Volatility</strong> via TryHackMe (Digital Forensics &amp; SOC Level 1 paths) and LetsDefend.</td>
+                                    <td>TryHackMe completion badges &amp; lab write-ups</td>
+                                    <td>Months 1&ndash;3</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Build network packet analysis skills</strong></td>
+                                    <td>Practice inspecting malicious PCAP files, C2 traffic, and DNS tunneling in <strong>Wireshark</strong>.</td>
+                                    <td>Annotated Wireshark investigation case study on portfolio</td>
+                                    <td>Months 2&ndash;4</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Earn foundational security certification</strong></td>
+                                    <td>Study for and pass <strong>CompTIA Security+</strong> (or Blue Team Level 1) to validate incident response and network security fundamentals.</td>
+                                    <td>Official certification badge &amp; exam score report</td>
+                                    <td>Months 4&ndash;6</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Develop forensic portfolio project</strong></td>
+                                    <td>Build a Python log-parsing script that detects suspicious login/network anomalies and write a mock DFIR investigation report.</td>
+                                    <td>Public GitHub repository &amp; downloadable PDF report</td>
+                                    <td>Months 5&ndash;7</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Gain industry &amp; professional exposure</strong></td>
+                                    <td>Attend local Malaysian cybersecurity meetups (e.g., OWASP Malaysia / CyberDSA) and apply for SOC/DFIR graduate or internship roles.</td>
+                                    <td>Updated CV, LinkedIn profile, &amp; event reflection notes</td>
+                                    <td>Months 6&ndash;9</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION G -->
+        <section class="portfolio-section" id="section-g">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section G &bull; Self-Reflection</span>
+                        <span class="section-subtag">Key Takeaways</span>
+                    </div>
+                    <h2>Personal Reflection</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <p><strong>What I Learned About My Selected Career:</strong> Researching real DFIR job postings revealed that digital forensics requires far more than technical curiosity—it demands strict legal discipline (maintaining chain of custody), systematic correlation across disk, RAM, database, and network artifacts, and the ability to write clear reports for non-technical stakeholders.</p>
+
+                    <p><strong>How My Understanding of Network Security Changed:</strong> Previously, I viewed network security primarily through preventative measures like encryption, firewalls, and secure coding. Through this exploration, I now understand network security equally as <strong>visibility and traceability</strong>: without proper packet capture, logging, and monitoring, investigators cannot reconstruct how an intrusion occurred.</p>
+
+                    <p><strong>Existing Skills Helping Me Enter This Career:</strong> My strongest entry advantages are my <strong>Python programming</strong> background (useful for automating log parsing), my <strong>MySQL and data analytics</strong> experience (essential for querying large event datasets), and my persistent, analytical approach to debugging complex problems.</p>
+
+                    <p><strong>My Most Important Competency Gap:</strong> My largest gap is hands-on experience with industry-standard forensic tools—specifically disk imaging (Autopsy/FTK), memory analysis (Volatility), and SIEM/EDR platforms—because my Software Development degree emphasized building applications rather than investigating breaches.</p>
+
+                    <p class="mb-0"><strong>First Action I Am Committed to Taking:</strong> Within the next two weeks, I will complete my ongoing Huawei ICT Academy modules in <strong>HCIA-Big Data V3.5</strong> and <strong>Artificial Intelligence Fundamentals</strong> to earn my official certificates before transitioning into dedicated network packet analysis labs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION H -->
+        <section class="portfolio-section bg-alt" id="section-h">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-meta">
+                        <span class="section-tag">Section H &bull; Evidence &amp; Citations</span>
+                        <span class="section-subtag">Verified Sources</span>
+                    </div>
+                    <h2>Supporting Evidence &amp; References</h2>
+                </div>
+                <div class="portfolio-card mb-0">
+                    <h3>1. Primary Job Market Evidence (JobStreet Malaysia, Accessed December 2026)</h3>
+                    <ul>
+                        <li>
+                            <strong>DFIR Analyst Job Listing:</strong> S Squad Sdn. Bhd., <em>Digital Forensics &amp; Incident Response (DFIR) Analyst</em>, Kuala Lumpur.
+                            <a href="assets/job-dfir-analyst-ssquad.pdf" target="_blank" class="evidence-btn"><i class="fas fa-file-pdf"></i>View PDF</a>
+                        </li>
+                        <li>
+                            <strong>Database Engineer Job Listing:</strong> AmBank Group, <em>Database Engineer</em>, Damansara, Selangor.
+                            <a href="assets/job-database-engineer-ambank.pdf" target="_blank" class="evidence-btn"><i class="fas fa-file-pdf"></i>View PDF</a>
+                        </li>
+                        <li>
+                            <strong>Software Developer Job Listing:</strong> Direct Access Solutions Sdn. Bhd., <em>Junior Software Developer</em>, Kuala Lumpur.
+                            <a href="assets/job-junior-sw-dev-directaccess.pdf" target="_blank" class="evidence-btn"><i class="fas fa-file-pdf"></i>View PDF</a>
+                        </li>
+                    </ul>
+
+                    <h3>2. Certifications, Technical Training &amp; Project Artifacts</h3>
+                    <ul>
+                        <li>
+                            <strong>Huawei ICT Academy &ndash; HCIA-Big Data V3.5 Course (In Progress / Enrolled):</strong> Portal record demonstrating ongoing training in big data and analytical processing.
+                            <a href="assets/course-hcia-big-data.png" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>View Portal Screenshot</a>
+                        </li>
+                        <li>
+                            <strong>Huawei ICT Academy &ndash; Artificial Intelligence Fundamentals Course (In Progress / Enrolled):</strong> Portal record showing foundational AI coursework relevant to modern security automation.
+                            <a href="assets/course-ai-fundamentals.png" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>View Portal Screenshot</a>
+                        </li>
+                        <li>
+                            <strong>Enhancing Professional Readiness with AI Certificate:</strong> Practical training in leveraging AI tools responsibly in professional workflows.
+                            <a href="assets/cert-ai-readiness.pdf" target="_blank" class="evidence-btn"><i class="fas fa-certificate"></i>View Certificate PDF</a>
+                        </li>
+                        <li>
+                            <strong>Microsoft Excel Workshop Certificate:</strong> Data organization, spreadsheet modeling, and analytical reporting skills.
+                            <a href="assets/cert-excel-workshop.pdf" target="_blank" class="evidence-btn"><i class="fas fa-certificate"></i>View Certificate PDF</a>
+                        </li>
+                        <li>
+                            <strong>Big Data Engineering Workshop (DSEP 2026) &ndash; Universiti Teknologi Malaysia (UTM), 26&ndash;30 October 2026:</strong> Registration proof for an intensive 5-day workshop covering big data engineering workflows and large-scale data processing.
+                            <a href="assets/workshop-big-data-utm-2026.png" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>View Registration Screenshot</a>
+                            <a href="assets/workshop-big-data-group.jpeg" target="_blank" class="evidence-btn"><i class="fas fa-camera"></i>Group Photo</a>
+                        </li>
+                        <li>
+                            <strong>Cybersecurity &amp; AI Workshop &ndash; &ldquo;How Hackers Break into AI&rdquo;:</strong> Hands-on exposure to AI attack vectors and offensive security concepts.
+                            <a href="assets/workshop-hackers-ai-poster.jpg" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>Poster</a>
+                            <a href="assets/workshop-hackers-ai-1.jpg" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>Workshop Screenshot 1</a>
+                            <a href="assets/workshop-hackers-ai-2.jpg" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>Workshop Screenshot 2</a>
+                        </li>
+                        <li>
+                            <strong>Community &amp; Industry Engagement &ndash; GNOME Asia Summit 2026 (31 Oct &ndash; 2 Nov 2026):</strong> Participation in open-source Linux/desktop ecosystem conference.
+                            <a href="assets/event-gnome-asia-2026.png" target="_blank" class="evidence-btn"><i class="fas fa-image"></i>Event Overview</a>
+                            <a href="assets/event-gnome-group.jpeg" target="_blank" class="evidence-btn"><i class="fas fa-camera"></i>Conference Photo</a>
+                        </li>
+                    </ul>
+
+                    <h3>3. Academic &amp; Industry Frameworks Referenced</h3>
+                    <ul class="mb-0">
+                        <li>MITRE Corporation. (2026). <em>MITRE ATT&amp;CK&reg; Enterprise Matrix</em>. Retrieved from https://attack.mitre.org/</li>
+                        <li>National Institute of Standards and Technology (NIST). (2025). <em>Computer Security Incident Handling Guide (NIST SP 800-61 Rev. 3)</em>. U.S. Department of Commerce.</li>
+                        <li>OWASP Foundation. (2025). <em>OWASP Top 10 Web Application Security Risks</em>. Retrieved from https://owasp.org/</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <div class="footer-social">
+                        <a href="https://github.com/iffahilliyyin-source" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/iffah-illiyyin-mohd-jawali-95b121433/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#section-a" title="Profile &amp; Direction"><i class="fas fa-user-shield"></i></a>
+                        <a href="#section-h" title="Evidence &amp; References"><i class="fas fa-folder-open"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-8 text-md-right">
+                    <p class="mb-0">&copy; 2026 Iffah Illiyyin &mdash; CSA30203 Computer Network Security E-Portfolio</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Button -->
+    <a class="back-to-top" href="#home" title="Back to Top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Clean Bootstrap 4 Scripts -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
