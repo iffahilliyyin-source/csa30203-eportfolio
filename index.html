@@ -1,0 +1,243 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Iffah Illiyyin | CSA30203 Computer Network Security E-Portfolio</title>
+    <meta name="description"
+        content="Academic & Career E-Portfolio for CSA30203 Special Topics in Computer Network Security — Iffah Illiyyin Binti Mohd Jawali">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/progressbar_barfiller.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Custom Palette & E-Portfolio Card Overrides -->
+    <style>
+        #preloader-active {
+            display: none !important;
+        }
+
+        /* =========================================================
+           PALETTE OVERRIDES
+           - Deep Plum:        #261732 (replaces yellow / primary dark)
+           - Warm Olive-Taupe: #AEA989 (replaces maroon / secondary accent)
+           ========================================================= */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #FAF9F6 !important;
+            color: #261732 !important;
+        }
+
+        /* Header & Sticky Navigation */
+        .header-area,
+        .main-header,
+        .header-sticky.sticky-bar {
+            background: #261732 !important;
+        }
+
+        .brand-title {
+            color: #FAF9F6 !important;
+            font-weight: 800;
+            font-size: 20px;
+            letter-spacing: 0.5px;
+            text-decoration: none !important;
+        }
+
+        .brand-title span {
+            color: #AEA989 !important;
+        }
+
+        .main-header .main-menu ul li a {
+            color: #FAF9F6 !important;
+            font-size: 14px !important;
+            padding: 24px 12px !important;
+        }
+
+        .main-header .main-menu ul li a:hover,
+        .main-header .main-menu ul li.active a {
+            color: #AEA989 !important;
+        }
+
+        .header-btn,
+        .btn {
+            background: #AEA989 !important;
+            color: #261732 !important;
+            border: 1px solid #AEA989 !important;
+            font-weight: 700 !important;
+        }
+
+        .header-btn:hover,
+        .btn:hover {
+            background: #261732 !important;
+            color: #AEA989 !important;
+            border-color: #AEA989 !important;
+        }
+
+        .header-btn::before,
+        .btn::before {
+            background: #261732 !important;
+        }
+
+        /* Hero Area */
+        .slider-area,
+        .single-slider {
+            background: #261732 !important;
+            background-image: none !important;
+            min-height: 440px !important;
+            padding-top: 90px;
+            padding-bottom: 50px;
+        }
+
+        .hero__caption h1 {
+            color: #FAF9F6 !important;
+            font-size: 46px !important;
+            font-weight: 800 !important;
+            margin-bottom: 12px !important;
+        }
+
+        .hero__caption p {
+            color: #AEA989 !important;
+            font-size: 18px !important;
+            font-weight: 600 !important;
+        }
+
+        .hero__caption .cd-headline,
+        .hero__caption .cd-words-wrapper b {
+            color: #FAF9F6 !important;
+            font-size: 20px !important;
+        }
+
+        /* Section Backgrounds & Titles */
+        .portfolio-section {
+            padding: 65px 0;
+        }
+
+        .portfolio-section.bg-alt {
+            background-color: #F3F1EA !important;
+        }
+
+        .section-tittle h2 {
+            color: #261732 !important;
+            font-size: 30px !important;
+            font-weight: 800 !important;
+        }
+
+        .section-tittle h2::before {
+            background: #AEA989 !important;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: #261732;
+            color: #AEA989;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.9px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+
+        /* Clean Card Layout (Meyawo / Black & White Style) */
+        .portfolio-card {
+            background: #FFFFFF;
+            border: 1px solid #E4E0D4;
+            border-left: 5px solid #261732;
+            border-top: 2px solid #AEA989;
+            border-radius: 8px;
+            padding: 24px 26px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 14px rgba(38, 23, 50, 0.06);
+        }
+
+        .portfolio-card h4 {
+            color: #261732 !important;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .portfolio-card h4 i {
+            color: #AEA989 !important;
+            margin-right: 8px;
+        }
+
+        .portfolio-card p,
+        .portfolio-card li {
+            color: #33293B !important;
+            font-size: 14.5px;
+            line-height: 1.7;
+        }
+
+        .portfolio-card a:not(.evidence-btn) {
+            color: #261732 !important;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        /* Candidate Profile List & Tech Stack Pills */
+        .profile-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+
+        .profile-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ECE8DC;
+            font-size: 14.5px;
+        }
+
+        .profile-list li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .tech-pill {
+            display: inline-block;
+            background: #261732;
+            color: #FAF9F6;
+            border: 1px solid #AEA989;
+            border-radius: 20px;
+            padding: 5px 13px;
+            font-size: 12.5px;
+            font-weight: 600;
+            margin: 4px 5px 4px 0;
+        }
+
+        /* Evidence Artifact Buttons */
+        .evidence-btn {
+            display: inline-block;
+            background: #261732 !important;
+            color: #FAF9F6 !important;
+            border: 1px solid #261732;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 7px 14px;
+            border-radius: 5px;
+            margin: 5px 7px 5px 0;
+            text-decoration: none !important;
+            transition: all 0.25s ease;
+        }
+
+        .evidence-btn i {
+            color: #AEA989
